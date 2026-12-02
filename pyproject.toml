@@ -83,7 +83,7 @@ sphinx = ">=5.0,<9.0"
 sphinx-rtd-theme = ">=1.3,<4.0"
 sphinx-autodoc-typehints = ">=1.19.5,<4.0.0"
 m2r2 = "^0.3"
-tomlkit = ">=0.13.0,<0.16"
+tomlkit = ">=0.15.3,<0.16"
 
 
 [tool.ruff]
